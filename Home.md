@@ -23,6 +23,16 @@ The diagram below shows how our system handles User Registration and User Login 
 
 ![](https://github.com/anuj15051990/Auth_work_flow/blob/master/AUTH%20Process.png)
 
+## User Registration Phase:
+  *  User uses a React.js register form to post user’s info (name, username, email, role, password) to Backend API /API/auth/signup.
+  *  Backend will check the existing users in the database and save users’ signup info to the database. Finally, It will return a message (successfully or fail).
+
+## User Login Phase:
+ *  User posts user/password to sign in to Backend RestAPI /API/auth/sign in.
+ *  Backend will check the username/password, if it is right, the Backend will create and JWT string with secret then return it to the Reactjs client.
+
+After signing, the user can request secured resources from the backend server by adding the JWT token in Authorization Header. For each request, the backend will check the JWT signature and then returns back the resources based on the user’s registered authorities.
+
 
 
 
