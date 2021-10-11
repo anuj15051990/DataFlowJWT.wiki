@@ -36,7 +36,7 @@ After signing, the user can request secured resources from the backend server by
 
 
 
-## Reactjs JWT Authentication would be built with 5 main kind blocks:
+## Reactjs JWT Authentication basic building blocks:
 
 * Reactjs Router is a standard library for routing in React. It enables the navigation among views of various components in a React Application, allows changing the browser URL, and keeps the UI in sync with the URL.
 * Reactjs Components let you split the UI into independent, reusable pieces, and think about each piece in isolation.
