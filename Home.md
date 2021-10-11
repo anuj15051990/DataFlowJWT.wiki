@@ -36,7 +36,13 @@ After signing, the user can request secured resources from the backend server by
 
 
 
+## Reactjs JWT Authentication would be built with 5 main kind blocks:
 
+* Reactjs Router is a standard library for routing in React. It enables the navigation among views of various components in a React Application, allows changing the browser URL, and keeps the UI in sync with the URL.
+* Reactjs Components let you split the UI into independent, reusable pieces, and think about each piece in isolation.
+* Reactjs Service is a bridge between Reactjs Component and Backend Server, it is used to do technical logic with Backend Server (using Ajax Engine to fetch data from Backend, or using Local Storage to save user login data) and returned a response data to React.js Components
+* Local Storage allows saving key/value pairs in a web browser. It is a place to save the login user’s info.
+* Axios – (an Ajax Engine) is a promise-based HTTP client for the browser and Node. js. Axios makes it easy to send asynchronous HTTP requests to REST endpoints and perform CRUD operations.
 
 
 
